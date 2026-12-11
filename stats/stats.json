@@ -1,20 +1,20 @@
 {
   "total": 646,
   "groups": {
-    "ulusal": 37,
-    "kibris tv": 7,
-    "youtube": 94,
-    "haber": 44,
-    "avrupa": 9,
-    "belgesel": 35,
-    "sinema dizi": 97,
-    "filmler": 55,
-    "dinlenme": 78,
-    "cocuk cizgi": 27,
-    "yerel": 87,
     "muzik": 18,
+    "avrupa": 9,
+    "yerel": 87,
+    "haber": 44,
     "yasam": 25,
-    "spor": 33
+    "filmler": 55,
+    "kibris tv": 7,
+    "belgesel": 35,
+    "spor": 33,
+    "sinema dizi": 97,
+    "cocuk cizgi": 27,
+    "ulusal": 37,
+    "youtube": 94,
+    "dinlenme": 78
   },
-  "updated": "2026-12-10 16:56:49 (TR)"
+  "updated": "2026-12-11 12:01:45 (TR)"
 }
