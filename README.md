@@ -19,6 +19,6 @@ https://cdn.jsdelivr.net/gh/k33n26/iptvturk@latest/playlist.m3u
 - 📺 **avrupa**: 9 kanal
 - 📺 **kibris tv**: 7 kanal
 
-Güncelleme: `2027-01-01 02:19:20 (TR)`
+Güncelleme: `2027-01-01 09:07:26 (TR)`
 Toplam Kanal: **646**
 <!-- STATS-END -->
